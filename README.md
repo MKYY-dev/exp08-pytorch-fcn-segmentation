@@ -24,3 +24,7 @@ python fcn_segmentation.py
 ![训练曲线](training_curves.png)
 
 ![测试样例](segmentation_results.png)
+
+## 初次实验权重
+
+[下载 FCN 参数](https://raw.githubusercontent.com/MKYY-dev/exp08-pytorch-fcn-segmentation/main/weights/fcn_landslide.pth)。使用根目录脚本中的 FCN 类加载。输入为四通道遥感影像，输出为单通道分数图。
